@@ -1,0 +1,142 @@
+body {
+    background: linear-gradient(135deg, cyan, purple) no-repeat;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header1 {
+    font-size: 4em;
+    color: #f3c808;
+    text-shadow: 2px 2px 0 #a5790b, 4px 4px 4px rgba(0,0,0,0.3);
+    margin-bottom: 0;
+}
+
+.divider {
+    border: 2px solid silver;
+    border-radius: 100px;
+    width: 95%;
+    margin: 0 auto 1em auto;
+    box-shadow: 2px 2px 0 rgb(105, 105, 105), 4px 4px 4px rgba(0,0,0,0.8);
+}
+
+.intro-text1 {
+    font-size: 2em;
+    color: #f3c808;
+    text-shadow: 2px 2px 0 #a5790b, 4px 4px 4px rgba(0,0,0,0.3);
+    margin: 1em auto;
+    text-align: center;
+}
+
+.cookie-container {
+    position: relative;
+    margin: 2em auto;
+}
+
+.fortune-cookie1 {
+    width: 20%;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.fortune-cookie1.scroll-in {
+    animation: scrollIn 0.5s ease-out;
+}
+
+@keyframes scrollIn {
+    0% { transform: translateX(-100%) scale(0.5); }
+    100% { transform: translateX(0) scale(1); }
+}
+
+
+
+#fortuneText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5em;
+    color: black;
+    background: linear-gradient(180deg, #d4c287, #af9d60) #d4c287;
+    padding: 1em;
+    border-radius: 10px 10px 30px 30px;
+    text-align: center;
+    z-index: 10;
+    display: none;
+}
+
+#resetBtn {
+    display: none;
+    margin-top: 2em;
+    padding: 0.5em 1.5em;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #f3c808;
+    box-shadow: #a5790b 4px 4px 4px rgba(0,0,0,0.3);
+    border-radius: 0.5em;
+
+}
+
+.foot-divider {
+    border: 2px solid silver;
+    border-radius: 100px;
+    width: 95%;
+    margin: 1em auto 1em auto;
+    box-shadow: 2px 2px 0 rgb(105, 105, 105), 4px 4px 4px rgba(0,0,0,0.8);
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .header1 {
+        font-size: 2.5em;
+    }
+
+    .intro-text1 {
+        font-size: 1.5em;
+    }
+
+    .fortune-cookie1 {
+        width: 40%;
+    }
+
+    #fortuneText {
+        font-size: 1.2em;
+        padding: 0.8em;
+    }
+
+    #resetBtn {
+        font-size: 0.9em;
+        padding: 0.4em 1.2em;
+    }
+}
+
+@media (max-width: 480px) {
+    .header1 {
+        font-size: 2em;
+    }
+
+    .intro-text1 {
+        font-size: 1.2em;
+    }
+
+    .fortune-cookie1 {
+        width: 60%;
+    }
+
+    #fortuneText {
+        font-size: 1em;
+        padding: 0.6em;
+    }
+
+    #resetBtn {
+        font-size: 0.8em;
+        padding: 0.3em 1em;
+    }
+}
